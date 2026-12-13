@@ -54,10 +54,9 @@ vercel.json                  reescritura a index.html para que las rutas del SPA
 - **Cómo se comprobó que no hubo regresiones:** `npm run build` (el compilador de TypeScript verifica todos los usos), `npm run test` (las 12 pruebas (consulta, carga, error con reintento, vacío, favoritos y servicio) siguen pasando) y una prueba manual de los estados de carga, resultado, vacío y error.
 
 ## Verificación final
-> Completar con tus datos reales después de ejecutar cada paso.
 
-- Pruebas ejecutadas (`npm run test`): [ ] — resultado: ______ (por ejemplo, 12 pruebas pasando)
-- Build generado correctamente (`npm run build`): [ ]
-- Preview comprobado (`npm run preview`): [ ]
-- Despliegue realizado en Vercel: [ ] — URL: ______
-- Fecha de verificación: ______
+- Pruebas ejecutadas (`npm run test`): resultado: 12 pruebas pasando
+- Build generado correctamente (`npm run build`)
+- Preview comprobado (`npm run preview`)
+- Despliegue realizado en Vercel: URL: https://pulso-abierto-ruby.vercel.app/
+- Fecha de verificación: 13/13/2026
