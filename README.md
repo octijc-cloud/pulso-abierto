@@ -2,7 +2,7 @@
 
 Aplicación web que consulta el precio actual de **Bitcoin, Ethereum y Solana** en dólares estadounidenses (USD). Permite filtrar y ordenar los resultados, ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al recargar la página.
 
-🔗 **Aplicación publicada:** <https://TU-PROYECTO.vercel.app> _(reemplazar por la URL real de Vercel)_
+🔗 **Aplicación publicada:** https://pulso-abierto-ruby.vercel.app/
 📦 **Repositorio:** <https://github.com/TU-USUARIO/TU-REPOSITORIO> _(reemplazar)_
 
 ## Tecnologías principales
